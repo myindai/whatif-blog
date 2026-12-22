@@ -1,0 +1,73 @@
+{
+  "app": "whatif",
+  "repo": "myind-ai/whatif-blog",
+  "origin": "https://myind-ai.github.io",
+  "base": "/whatif-blog/",
+  "hub": "/whatif-blog/",
+  "name": "WhatIf",
+  "title": "Alternate history and shared stories",
+  "description": "Guides to writing what-if stories, alone or with other people.",
+  "job": "One question, many timelines",
+  "text": "Start with a what-if about history, films or the future, then swipe through the branches other people wrote.",
+  "site": "https://whatif.myind.ai",
+  "store": "https://apps.apple.com/app/id6791663714",
+  "get": [
+    "Get the app",
+    "https://apps.apple.com/app/id6791663714"
+  ],
+  "getLong": "Get it on the App Store",
+  "nav": [
+    [
+      "Articles",
+      "/whatif-blog/"
+    ],
+    [
+      "About the app",
+      "https://whatif.myind.ai"
+    ],
+    [
+      "Source on GitHub",
+      "https://github.com/myind-ai/whatif-blog"
+    ]
+  ],
+  "legal": [
+    [
+      "Privacy",
+      "https://whatif.myind.ai/privacy"
+    ],
+    [
+      "Terms",
+      "https://whatif.myind.ai/terms"
+    ]
+  ],
+  "bg": "#FFF8F0",
+  "hard": false,
+  "empty": "The first ones are being written.",
+  "family": [
+    [
+      "Find and look after the files on your phone (Myind)",
+      "https://myind-ai.github.io/myind-blog/"
+    ],
+    [
+      "Manga, manhwa and manhua, explained (Drishan)",
+      "https://myind-ai.github.io/drishan-blog/"
+    ],
+    [
+      "Speaking practice you can do alone (Unmute)",
+      "https://myind-ai.github.io/unmute-blog/"
+    ],
+    [
+      "Resumes and interviews, step by step (Kaabil AI)",
+      "https://myind-ai.github.io/kaabil-blog/"
+    ],
+    [
+      "Habits and reminders that hold up (Relog)",
+      "https://myind-ai.github.io/relog-blog/"
+    ],
+    [
+      "Find customers by being useful (OpenReply)",
+      "https://myind-ai.github.io/openreply-blog/"
+    ]
+  ],
+  "indexnow": "5b2a2f5d8e65ee0a5da79fc34a797cc8"
+}

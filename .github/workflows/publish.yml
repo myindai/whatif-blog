@@ -1,0 +1,11 @@
+name: Publish
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+  schedule:
+    - cron: '35 3 * * *' # every morning in India; publishes only when an article's day has come
+permissions: { contents: read, pages: write, id-token: write, actions: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  publish:
+    uses: myind-ai/blog-kit/.github/workflows/publish.yml@main
