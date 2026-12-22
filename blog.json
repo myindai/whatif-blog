@@ -1,7 +1,7 @@
 {
   "app": "whatif",
-  "repo": "myind-ai/whatif-blog",
-  "origin": "https://myind-ai.github.io",
+  "repo": "myindai/whatif-blog",
+  "origin": "https://myindai.github.io",
   "base": "/whatif-blog/",
   "hub": "/whatif-blog/",
   "name": "WhatIf",
@@ -27,7 +27,7 @@
     ],
     [
       "Source on GitHub",
-      "https://github.com/myind-ai/whatif-blog"
+      "https://github.com/myindai/whatif-blog"
     ]
   ],
   "legal": [
@@ -46,27 +46,27 @@
   "family": [
     [
       "Find and look after the files on your phone (Myind)",
-      "https://myind-ai.github.io/myind-blog/"
+      "https://myindai.github.io/myind-blog/"
     ],
     [
       "Manga, manhwa and manhua, explained (Drishan)",
-      "https://myind-ai.github.io/drishan-blog/"
+      "https://myindai.github.io/drishan-blog/"
     ],
     [
       "Speaking practice you can do alone (Unmute)",
-      "https://myind-ai.github.io/unmute-blog/"
+      "https://myindai.github.io/unmute-blog/"
     ],
     [
       "Resumes and interviews, step by step (Kaabil AI)",
-      "https://myind-ai.github.io/kaabil-blog/"
+      "https://myindai.github.io/kaabil-blog/"
     ],
     [
       "Habits and reminders that hold up (Relog)",
-      "https://myind-ai.github.io/relog-blog/"
+      "https://myindai.github.io/relog-blog/"
     ],
     [
       "Find customers by being useful (OpenReply)",
-      "https://myind-ai.github.io/openreply-blog/"
+      "https://myindai.github.io/openreply-blog/"
     ]
   ],
   "indexnow": "5b2a2f5d8e65ee0a5da79fc34a797cc8"

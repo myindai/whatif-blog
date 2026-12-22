@@ -2,7 +2,7 @@
 
 Guides to writing what-if stories, alone or with other people. Written by the makers of [WhatIf](https://whatif.myind.ai).
 
-**Read it: https://myind-ai.github.io/whatif-blog/**
+**Read it: https://myindai.github.io/whatif-blog/**
 
 Each article gives the short answer first, then the steps, an example, what can go wrong, and its sources. Articles are written with AI help and checked against those sources before they are published.
 
@@ -13,7 +13,7 @@ Open the file in [`articles/`](articles), press the pencil and propose the chang
 ## How publishing works
 
 - One Markdown file is one article. The block at the top holds its title, description, `date` and `checked`.
-- Every morning a GitHub Action builds the blog with [blog-kit](https://github.com/myind-ai/blog-kit). An article goes out on its `date`, and only when `checked` is `true`.
+- Every morning a GitHub Action builds the blog with [blog-kit](https://github.com/myindai/blog-kit). An article goes out on its `date`, and only when `checked` is `true`.
 - Nothing is collected here: no tracking, no cookies, no sign-in.
 
 ## Licence

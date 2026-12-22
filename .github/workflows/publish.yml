@@ -8,4 +8,4 @@ permissions: { contents: read, pages: write, id-token: write, actions: write }
 concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   publish:
-    uses: myind-ai/blog-kit/.github/workflows/publish.yml@main
+    uses: myindai/blog-kit/.github/workflows/publish.yml@main
